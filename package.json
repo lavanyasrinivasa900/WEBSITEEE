@@ -1,0 +1,1 @@
+{"name":"cyber-safety","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start","test":"node --experimental-strip-types --test tests/checkLink.test.ts","check":"node scripts/check.mjs"},"dependencies":{"next":"^15.5.31","react":"^19.3.1","react-dom":"^19.3.1"},"devDependencies":{"@types/node":"^22.20.8","@types/react":"^19.3.4","typescript":"^5.9.3"}}
